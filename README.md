@@ -44,8 +44,6 @@ When I run into a problem, I usually end up building the tool that solves it. I 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Watercityli&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=1f6feb&text_color=c9d1d9&rank_icon=github" height="160" alt="GitHub stats" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0b2a5c,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
 </div>
