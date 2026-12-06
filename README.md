@@ -1,258 +1,118 @@
+<!-- ───────────────────────────  HEADER  ─────────────────────────── -->
+
 <div align="center">
 
-# 👨‍💻 Eren Gün
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b2a5c,100:1f6feb&height=200&section=header&text=Eren%20G%C3%BCn&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineering%20%C2%B7%20Sakarya%20University&descSize=18&descAlignY=58&descAlign=50&animation=fadeIn" width="100%" alt="Eren Gün" />
 
-### Computer Engineering · Software Engineering · AI Systems
+<a href="https://egun.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+things+to+understand+how+they+work.;Full-stack+%E2%80%94+from+interface+to+deployment.;Learning+platforms+%C2%B7+Dev+tools+%C2%B7+AI+systems" alt="Typing intro" />
+</a>
 
-**I build things to understand how they work.**
+<br/>
 
-[Website](https://egun.dev) ·
-[GitHub](https://github.com/Watercityli)
+[![Website](https://img.shields.io/badge/egun.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://egun.dev)
+[![Koderin](https://img.shields.io/badge/Koderin-0b2a5c?style=for-the-badge&logo=bookstack&logoColor=white)](https://loxen.egun.dev)
+[![Email](https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eren.gun5834@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=Watercityli&style=for-the-badge&color=1f6feb&label=VIEWS)
 
 </div>
 
----
+<br/>
 
-```txt
-eren@devbox:~$ whoami
+## ◆ About
 
-Computer Engineering student at Sakarya University
-building software, learning systems and experimenting with AI.
-
-Current direction:
-  → Software Engineering
-  → Backend Architecture
-  → AI & Agent Systems
-  → Developer Tools
-  → Web Applications
+```ts
+const eren = {
+  role:      "Computer Engineering Student @ Sakarya University",
+  builds:    ["learning platforms", "developer tools", "real-world systems"],
+  approach:  "full-stack — UI → database → server → deployment",
+  exploring: ["AI agents", "local inference", "system design"],
+  motto:     "Make it useful before making it impressive.",
+};
 ```
 
-## 01 — About Me
+When I hit a problem, I usually end up building the tool that solves it. I like owning every layer of a system — and keeping each one simple enough to understand.
 
-I'm **Eren Gün**, a Computer Engineering student at **Sakarya University**.
+<br/>
 
-I enjoy building software that looks simple on the surface but is well-structured underneath.
+## ◆ Featured Work
 
-My interests currently sit around:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://loxen.egun.dev">Koderin</a></h3>
+      <img src="https://img.shields.io/badge/status-live-2ea043?style=flat-square" />
+      <img src="https://img.shields.io/badge/PWA-installable-1f6feb?style=flat-square" />
+      <p>A study platform with structured lessons, exam prep and <b>in-browser compilers</b>. Accounts, plans and an admin panel for managing access — installable like a native app.</p>
+      <sub><code>Supabase</code> · <code>PostgreSQL</code> · <code>Cloudflare Pages</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://egun.dev/formethods">ForMethods</a></h3>
+      <img src="https://img.shields.io/badge/status-live-2ea043?style=flat-square" />
+      <img src="https://img.shields.io/badge/zero-setup-1f6feb?style=flat-square" />
+      <p>An interactive guide that runs <b>Python, C++, JavaScript and C#</b> directly in the browser — no installs, no configuration, just code.</p>
+      <sub><code>JavaScript</code> · <code>In-browser runtimes</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Watercityli/neural-flow">Neural Flow</a></h3>
+      <img src="https://img.shields.io/badge/open%20source-AI-8957e5?style=flat-square" />
+      <p>A visualizer that steps through how data flows <b>layer by layer</b> inside a neural network — built to make the math feel tangible.</p>
+      <sub><code>AI</code> · <code>Visualization</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 Yurtos</h3>
+      <img src="https://img.shields.io/badge/status-in%20development-d29922?style=flat-square" />
+      <p>A <b>dormitory operating system</b>: laundry booking, quota-based events and role-based access for staff and students — multi-tenant by design.</p>
+      <sub><code>RBAC</code> · <code>Audit logs</code> · <code>Multi-tenant</code></sub>
+    </td>
+  </tr>
+</table>
 
-`Software Engineering × AI × Systems`
+<p align="center"><sub>🌐 And the portfolio itself — <a href="https://egun.dev"><b>egun.dev</b></a> — an explorable 3D world.</sub></p>
 
-I like turning ideas into actual products — from developer tools and interactive learning platforms to systems designed around real-world problems.
+<br/>
 
-Rather than focusing only on frameworks, I'm working toward understanding how software is:
-
-- designed
-- structured
-- secured
-- scaled
-- maintained
-
----
-
-## 02 — Current Focus
-
-```python
-current_focus = {
-    "learning": [
-        "Python",
-        "Computer Engineering",
-        "Software Architecture",
-        "Artificial Intelligence"
-    ],
-
-    "building": [
-        "Web Applications",
-        "Backend Systems",
-        "Developer Tools"
-    ],
-
-    "exploring": [
-        "AI Agents",
-        "Local AI",
-        "System Design",
-        "Automation"
-    ]
-}
-```
-
----
-
-## 03 — Tech Stack
-
-### Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" width="48" title="Python" alt="Python" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=cpp" width="48" title="C++" alt="C++" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=js" width="48" title="JavaScript" alt="JavaScript" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=html" width="48" title="HTML5" alt="HTML5" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=css" width="48" title="CSS3" alt="CSS3" />
-</p>
-
-### Web
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs" width="48" title="Next.js" alt="Next.js" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=react" width="48" title="React" alt="React" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=nodejs" width="48" title="Node.js" alt="Node.js" />
-</p>
-
-### Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres" width="48" title="PostgreSQL" alt="PostgreSQL" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=mongodb" width="48" title="MongoDB" alt="MongoDB" />
-</p>
-
-### Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" width="48" title="Git" alt="Git" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=github" width="48" title="GitHub" alt="GitHub" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" width="48" title="Visual Studio Code" alt="Visual Studio Code" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" width="48" title="Vercel" alt="Vercel" />
-</p>
-
----
-
-## 04 — Engineering Interests
-
-I'm especially interested in systems involving:
-
-- Backend Architecture
-- Database Design
-- Role-Based Access Control
-- Authentication & Authorization
-- Audit Logging
-- Multi-Tenant Systems
-- Privacy-Conscious Applications
-- Developer Tooling
-- AI-Powered Software
-- Automation
-
----
-
-## 05 — How I Like to Build
-
-```txt
-01. Keep the interface simple.
-
-02. Keep the architecture understandable.
-
-03. Collect only the data you actually need.
-
-04. Design before scaling.
-
-05. Make the product useful before making it impressive.
-
-06. Understand the fundamentals instead of only memorizing tools.
-```
-
----
-
-## 06 — Currently Learning
-
-I'm currently going deeper into:
-
-```txt
-├── Python
-├── Data Structures & Algorithms
-├── Backend Engineering
-├── Database Design
-├── Software Architecture
-├── Artificial Intelligence
-├── Agent-Based Systems
-└── Local Model Inference
-```
-
-Long-term, I want to build software where:
-
-> **AI is part of the system — not just a button added to it.**
-
----
-
-## 07 — Real-World Software
-
-I enjoy building systems that solve practical operational problems.
-
-Some areas I'm experimenting with include:
-
-```txt
-Real-World Systems
-      │
-      ├── Scheduling
-      ├── Capacity Management
-      ├── Role-Based Access
-      ├── Admin Panels
-      ├── Audit Logs
-      ├── Database Architecture
-      └── Multi-Tenant Systems
-```
-
-I like projects where software replaces inefficient manual workflows with something simpler and more reliable.
-
----
-
-## 08 — Developer Philosophy
-
-```txt
-eren@devbox:~$ cat philosophy.txt
-
-Build useful things.
-Understand the fundamentals.
-Keep things simple.
-Stay curious.
-Iterate constantly.
-```
-
----
-
-## 09 — GitHub Activity
+## ◆ Tech Stack
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Watercityli&show_icons=true&hide_border=true&theme=github_dark"
-    height="165"
-    alt="Eren Gün GitHub Stats"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Watercityli&layout=compact&hide_border=true&theme=github_dark"
-    height="165"
-    alt="Most Used Languages"
-  />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,cs,html,css&perline=7" alt="Languages" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,supabase,postgres,mongodb,cloudflare,vercel,git,vscode&perline=10" alt="Frameworks & tools" />
 </p>
 
----
+<br/>
 
-## 10 — Connect
+## ◆ How I Build
+
+| | Principle |
+|:-:|:--|
+| `01` | Keep the interface simple — and the architecture understandable. |
+| `02` | Collect only the data you actually need. |
+| `03` | Design before scaling. |
+| `04` | Make it useful before making it impressive. |
+| `05` | Understand the fundamentals, not just the tools. |
+
+<br/>
+
+## ◆ GitHub Activity
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/egun.dev-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://egun.dev)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Watercityli-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Watercityli)
+<img src="https://github-readme-stats.vercel.app/api?username=Watercityli&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=1f6feb&text_color=c9d1d9&rank_icon=github" height="165" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=Watercityli&hide_border=true&background=0d1117&ring=1f6feb&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" height="165" alt="GitHub streak" />
 
 </div>
 
----
+<br/>
+
+<!-- ───────────────────────────  FOOTER  ─────────────────────────── -->
 
 <div align="center">
 
-### Build. Learn. Improve. Repeat.
+> **AI should be part of the system — not just a button added to it.**
 
-<sub>
-Computer Engineering student exploring software engineering, AI systems and developer tools.
-</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0b2a5c,100:0d1117&height=110&section=footer" width="100%" alt="" />
 
 </div>
